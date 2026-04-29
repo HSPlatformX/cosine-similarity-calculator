@@ -1,0 +1,7 @@
+## streamlit run app.py
+
+streamlit
+sentence-transformers
+scipy
+numpy
+torch
